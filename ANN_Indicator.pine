@@ -75,8 +75,8 @@ l3_0 = PineActivationFunctionTanh(l2_0*0.3385061186 + l2_1*0.6218531956 + l2_2*-
 buying = l3_0 > threshold ? true : l3_0 < -threshold ? false : buying[1]
 
 hline(0, title="base line")
-hline(threshold, title="upper threshold", color=green, linestyle=dotted)
-hline(-threshold, title="lower threshold", color=red, linestyle=dotted)
+plot(threshold, title="upper threshold", color=green, style=circles, linewidth=1)
+plot(-threshold, title="lower threshold", color=red, style=circles, linewidth=1)
 
 bgcolor(buying ? green : red, transp=20)
 plot(l3_0, color=silver, style=area, transp=75)
